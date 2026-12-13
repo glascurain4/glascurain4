@@ -4,6 +4,13 @@ Robotics and Digital Systems Engineering student at Tecnológico de Monterrey, M
 
 Right now I work on LiDAR perception in the driverless team of [High Speed Karlsruhe](https://www.highspeed-karlsruhe.de) (Formula Student) with ROS 2, C++ and Python. Before that I spent a year on avionics hardware at GE Aerospace.
 
+<table>
+  <tr>
+    <td width="50%"><img src="unaq_crop.jpg" alt="Gabriel at UNAQ during NASA Space Apps Challenge 2025"><br><sub>NASA Space Apps Challenge 2025 at UNAQ, Querétaro</sub></td>
+    <td width="50%"><img src="group_crop.jpg" alt="Gabriel with friends after presenting their FPGA project"><br><sub>With my team after presenting our FPGA project</sub></td>
+  </tr>
+</table>
+
 ## Projects
 
 <table>

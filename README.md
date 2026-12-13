@@ -52,4 +52,4 @@ Jetson Nano · ESP32 · ATmega328P · Raspberry Pi · Vivado · KiCad · Proteus
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/gabriellascurain-b85288337) · laga1011@h-ka.de · a01707236@tec.mx
+[LinkedIn](https://www.linkedin.com/in/gabriel-lascurain-b85288337) · laga1011@h-ka.de · a01707236@tec.mx

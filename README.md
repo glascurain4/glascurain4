@@ -1,13 +1,15 @@
 # Gabriel Lascurain
 
-Robotics and Digital Systems Engineering student at Tecnológico de Monterrey, Mexico. I'm on exchange at Hochschule Karlsruhe until July 2027.
+Robotics and Digital Systems Engineering student at Tecnológico de Monterrey, Mexico. I'm on a year exchange at Hochschule Karlsruhe WS26-SS27.
 
-Right now I work on LiDAR perception in the driverless team of [High Speed Karlsruhe](https://www.highspeed-karlsruhe.de) (Formula Student) with ROS 2, C++ and Python. Before that I spent a year on avionics hardware at GE Aerospace.
+Right now I work in the driverless team of [High Speed Karlsruhe](https://www.highspeed-karlsruhe.de) (Formula Student) with ROS 2, C++ and Python. Before that I spent a year at GE Aerospace as a Hardware Avionics Intern.
+
+Here I share some of the projects I had the opportunity to work on, from academic/professional to more personal ones :)
 
 <table>
   <tr>
-    <td width="50%"><img src="unaq_crop.jpg" alt="Gabriel at UNAQ during NASA Space Apps Challenge 2025"><br><sub>NASA Space Apps Challenge 2025 at UNAQ, Querétaro</sub></td>
-    <td width="50%"><img src="group_crop.jpg" alt="Gabriel with friends after presenting their FPGA project"><br><sub>With my team after presenting our FPGA project</sub></td>
+    <td width="50%"><img src="unaq_crop.jpg" alt="Gabriel at UNAQ during NASA Space Apps Challenge 2025"><br></td>
+    <td width="50%"><img src="group_crop.jpg" alt="Gabriel with friends after presenting their FPGA project"><br></td>
   </tr>
 </table>
 

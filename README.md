@@ -17,7 +17,7 @@ Here I share some of the projects I had the opportunity to work on, from academi
 
 <table>
   <tr>
-    <td width="42%" align="center"><a href="https://github.com/glascurain4/puzzlebot-autonomous-nav"><img src="https://github.com/glascurain4/puzzlebot-autonomous-nav/raw/main/docs/img/demo.gif" alt="PuzzleBot driving the track" width="340"></a></td>
+    <td width="42%" align="center"><a href="https://github.com/glascurain4/puzzlebot-autonomous-nav"><img src="https://github.com/glascurain4/puzzlebot-autonomous-nav/raw/main/docs/img/demo_track.gif" alt="PuzzleBot driving the track" width="340"></a></td>
     <td>
       <h3><a href="https://github.com/glascurain4/puzzlebot-autonomous-nav">PuzzleBot autonomous navigation</a></h3>
       Line following with OpenCV, traffic light and sign detection with a YOLOv8 model we trained on our own dataset, and a ROS 2 node that turns both into velocity commands. It finished the official Manchester Robotics track with no intervention.

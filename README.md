@@ -49,7 +49,7 @@ Here I share some of the projects I had the opportunity to work on, from academi
     </td>
   </tr>
   <tr>
-    <td width="42%" align="center"><a href="https://github.com/glascurain4/Valeo-ULS-Simulation"><img src="https://github.com/glascurain4/Valeo-ULS-Simulation/raw/main/images/pcb_assembled.jpg" alt="Assembled sensor box PCB with its 12 relays" height="190"></a></td>
+    <td width="42%" align="center"><a href="https://github.com/glascurain4/Valeo-ULS-Simulation"><img src="img/valeo.jpg" alt="Assembled sensor box PCB with its 12 relays" width="340"></a></td>
     <td>
       <h3><a href="https://github.com/glascurain4/Valeo-ULS-Simulation">ULS sensor fault box, with Valeo</a></h3>
       A relay box that injects shorts and open circuits into the ultrasonic parking sensor lines of an ECU, so its diagnostics can be tested without touching the harness. Custom 12-relay PCB, ATmega328P firmware over UART and a FastAPI web interface. We demoed it to Valeo's engineers.

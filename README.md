@@ -16,7 +16,7 @@ Right now I work on LiDAR perception in the driverless team of [High Speed Karls
     </td>
   </tr>
   <tr>
-    <td width="45%"><a href="https://github.com/glascurain4/tello-uav-visual-tracking"><img src="https://github.com/glascurain4/tello-uav-visual-tracking/raw/main/docs/img/demo_ros2.gif" alt="Tello following a target"></a></td>
+    <td width="45%"><a href="https://github.com/glascurain4/tello-uav-visual-tracking"><img src="https://github.com/glascurain4/tello-uav-visual-tracking/raw/main/docs/img/ros2_session.gif" alt="Live ROS 2 session: terminals, mask, HSV trackbars and the camera view while the Tello follows the target"></a></td>
     <td>
       <h3><a href="https://github.com/glascurain4/tello-uav-visual-tracking">Tello UAV visual tracking</a></h3>
       A DJI Tello that finds a colored target and holds it centered and at a fixed distance, with proportional control on yaw, altitude and range. Built twice, as one script and as ROS 2 driver, vision and control nodes, with low battery and height fail-safes.

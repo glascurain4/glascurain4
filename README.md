@@ -45,7 +45,7 @@ Here I share some of the projects I had the opportunity to work on, from academi
 More projects
 
 - [CLARA pre-triage robot](https://github.com/glascurain4/clara_pre-triage_robot). An ESP32 robot driven over MQTT that measures heart rate, SpO₂, temperature and weight, with Node-RED and a web app for the kiosk, a live dashboard and a shareable result with a QR code. 3D-printed body.
-- [DIANA](https://github.com/glascurain4/diana_nasa_spaceapps2025). Our NASA Space Apps Challenge 2025 project, 2nd place. A dashboard that classifies exoplanet candidates from Kepler, K2 and TESS data with ML models. FastAPI and scikit-learn backend, React frontend.
+- [DIANA](https://github.com/glascurain4/diana_nasa_spaceapps2025). Our project for the "A World Away: Hunting for Exoplanets with AI" challenge at NASA Space Apps 2025, 2nd place at the Querétaro local event. A dashboard that classifies exoplanet candidates from Kepler and TESS data with LightGBM models. FastAPI backend, React frontend.
 - [AES-128 in VHDL](https://github.com/glascurain4/Hardware-Encryption-Decriptyon-AES). Encryption and decryption on an FPGA for a course project. I led the InvShiftRows module, and we presented it to Intel México.
 
 ## What I'm working on
